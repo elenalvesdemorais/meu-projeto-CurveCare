@@ -55,12 +55,14 @@ return (
             <h1>Nossa Vitrine</h1>
             <p>Produtos e serviços CurveCare para sua melhor versão.</p>
         </div>
+
+        {/*grid que organiza a exibição dos cards */}
         <div
-        className="produtos-grid">
+        className="produtos-grid"> {/*mapeamento das lista para transformar cada objeto 'produto' em um componente card*/}
             {listaProdutos.map((produto) =>
             (
                 <Card
-                key={produto.id}
+                key={produto.id} 
                 titulo={produto.titulo}
                 preco={produto.preco}
                 categoria={produto.categoria}
