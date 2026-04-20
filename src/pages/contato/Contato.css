@@ -15,6 +15,7 @@
   color: #fff;
 }
 
+/*container que divide a tela entre Sidebar e formulário*/
 .contato-container {
   max-width: 1200px;
   margin: 0 auto;
@@ -23,12 +24,14 @@
   gap: 40px;
 }
 
+/*coluna lateral de informações*/
 .contato-sidebar {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
+/* cards de informaçãp(email, telefone, endereço) */
 .info-card {
   background: #111;
   padding: 30px;
@@ -73,6 +76,7 @@
   gap: 20px;
 }
 
+/*estilização geral das entradas de texto e seleção */
 .contato-form-area input, 
 .contato-form-area select, 
 .contato-form-area textarea {

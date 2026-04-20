@@ -141,6 +141,7 @@ function Contato() {
             <div className="field">
               <label>Assunto</label>
               <select name="assunto" value={formData.assunto} onChange={handleChange} required>
+                {/*opção padrão vazia para forçar o usuário a escolher uma válida*/}
                 <option value="">Selecione um motivo...</option>
                 <option value="duvida">Dúvida sobre Produtos</option>
                 <option value="parceria">Parcerias</option>
