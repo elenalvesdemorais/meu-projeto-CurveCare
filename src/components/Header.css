@@ -1,3 +1,4 @@
+/*container principal do Header */
 .navbar {
     background-color: var(--white);
     border-bottom: 2px solid var(--secondary);
@@ -59,11 +60,13 @@
     transition: transform 0.2s, backgroud-color 0.3s;
 }
 
+/*efeitos de interação do botão */
 .btn-agendar:hover {
     background-color: #4a148c;
     transform: scale(1.05); 
 }
 
+/* responsividade mobile */
 @media (max-width: 768px) {
     .navbar-menu {
         display: none;
