@@ -1,8 +1,8 @@
 import React from 'react';
 import {useNavigate} from 'react-router-dom'
 import './Estetica.css'; 
-import imgMassagem from '../../assets/imgDrenagem.jpg' 
-import imgDrenagem from '../../assets/imgMassagem.jpg'
+import imgMassagem from '../../assets/imgMassagem.jpg' 
+import imgDrenagem from '../../assets/imgDrenagem.jpg'
 
  function Estetica() {
     const navigate = useNavigate();
