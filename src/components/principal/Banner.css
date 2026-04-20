@@ -1,0 +1,13 @@
+.logo-banner {
+  max-width: 250px 300px; 
+  height: auto; 
+  width: 100%; 
+  margin-bottom: 20px; 
+}
+
+@media (max-width: 768px) {
+  .logo-banner {
+    /* No celular, a logo fica um pouco menor para caber melhor na tela toque */
+    max-width: 280px; 
+  }
+}

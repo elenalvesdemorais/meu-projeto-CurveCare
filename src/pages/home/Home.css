@@ -1,0 +1,153 @@
+.home-container {
+  width: 100%;
+  background-color: #080808; 
+  color: white;
+  overflow-x: hidden; 
+}
+
+.section-features {
+  padding: 80px 10%; 
+  text-align: center;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  color: #d1c4e9;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 50px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 30px;
+  max-width: 1200px; 
+  margin: 0 auto;
+}
+
+.feature-card-text {
+  background: #111;
+  border: 1px solid #331452;
+  padding: 30px 20px;
+  border-radius: 20px;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 150px;
+}
+
+.feature-card-text:hover {
+  border-color: #6a1b9a;
+  transform: translateY(-5px);
+}
+
+.feature-card-text h3 {
+  color: #6a1b9a;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.feature-card-text p {
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+.section-experience {
+  background: linear-gradient(to right, #111, #080808);
+  padding: 80px 10%;
+  display: flex;
+  justify-content: center;
+}
+
+.exp-text {
+  max-width: 800px;
+  text-align: center;
+}
+
+.exp-text h3 {
+  font-size: 1.4rem;
+  color: #d1c4e9;
+  margin-bottom: 30px;
+}
+
+.exp-items {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap; 
+}
+
+.exp-item {
+  background: #111;
+  border: 1px solid #331452;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 250px;
+}
+
+.exp-item span {
+  font-size: 2rem;
+}
+
+.section-cta {
+  text-align: center;
+  padding: 60px 10%;
+}
+
+.section-cta h2 {
+  font-size: 1.8rem;
+  color: #d1c4e9;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #6a1b9a;
+  color: #6a1b9a;
+  padding: 15px 40px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+
+.btn-outline:hover {
+    background: #6a1b9a;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .section-features, .section-experience {
+        padding: 60px 20px;
+    }
+    
+    .section-title {
+        font-size: 1.2rem;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr; 
+        width: 100%;
+    }
+
+    .exp-items {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .exp-item {
+        width: 100%; 
+    }
+}
+
+.logo-banner {
+  max-width: 250px 350px; 
+  height: auto; 
+  width: 100%; 
+  margin-bottom: 20px; 
+}
